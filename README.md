@@ -93,19 +93,19 @@ BAUD_RATE = 9600
 
 python uart_interface.py
 
-###Workflow:
+### Workflow:
 
 1. Setup Password: Enter a password to hash and store.
 
 2. Enter Password: Type passwords to authenticate.
 
-The script shows:
+3. The script shows:
 
-Auth OK (green LED lights)
+  - Auth OK (green LED lights)
 
-Wrong (red LED lights)
+  - Wrong (red LED lights)
 
-Locked (system locks after 3 failures)
+  - Locked (system locks after 3 failures)
 
 ---
 
@@ -129,6 +129,7 @@ Modules:
 
 ## 💡 Example Session
 
+```python
 Setup Password:
 > abcd
 Enter Password:
@@ -137,7 +138,7 @@ Wrong
 Try again...
 > abcd
 Auth OK
-
+```
 ---
 
 ## 📝 License
