@@ -32,7 +32,7 @@ This project implements a secure **password authentication system** on the **Bas
 > **Tip:** Use current-limiting resistors in series with LEDs (220 Ω recommended).
 
 **Example wiring:**  
-![Breadboard Setup](./IMG_6133.jpg)
+![Breadboard Setup](./Circuit-Image-with-Connections.jpg)
 
 ---
 
