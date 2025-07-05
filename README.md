@@ -86,14 +86,18 @@ Edit `uart_interface.py` to set your COM port:
 ```python
 PORT = "COM13"
 BAUD_RATE = 9600
-Run:
+```
+---
+
+### Run:
 
 python uart_interface.py
-Workflow:
 
-Setup Password: Enter a password to hash and store.
+###Workflow:
 
-Enter Password: Type passwords to authenticate.
+1. Setup Password: Enter a password to hash and store.
+
+2. Enter Password: Type passwords to authenticate.
 
 The script shows:
 
@@ -103,22 +107,27 @@ Wrong (red LED lights)
 
 Locked (system locks after 3 failures)
 
-🧩 System Overview
+---
+
+## 🧩 System Overview
+
 Modules:
 
-fsm_controller orchestrates password setup, comparison, and UART responses.
+ - fsm_controller orchestrates password setup, comparison, and UART responses.
 
-sha256_core computes hashes.
+ - sha256_core computes hashes.
 
-uart_rx and uart_tx handle serial I/O.
+ - uart_rx and uart_tx handle serial I/O.
 
-bram saves the stored hash.
+ - bram saves the stored hash.
 
-lockout counts failed attempts.
+ - lockout counts failed attempts.
 
-top instantiates and connects everything.
+ - top instantiates and connects everything.
 
-💡 Example Session
+---
+
+## 💡 Example Session
 
 Setup Password:
 > abcd
@@ -129,7 +138,9 @@ Try again...
 > abcd
 Auth OK
 
-📝 License
+---
+
+## 📝 License
 MIT License. See LICENSE file for details.
 
 🙏 Acknowledgments
